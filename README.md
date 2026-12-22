@@ -56,8 +56,8 @@
 <a href="https://holloware.dev/pixelguard/"><img src="assets/pixelguard-engine.svg" width="100%" alt="Pixel Guard checks messages as they pass, stops a scam, a deceptive link and an impersonator, and files each on record"></a>
 
 <p align="center">
-  <a href="https://holloware.dev/pixelguard/"><img src="assets/pixelguard-reports.svg" width="479" alt="A member reports a scam message, and moderators remove it from one card"></a>
-  <a href="https://holloware.dev/pixelguard/"><img src="assets/pixelguard-settings.svg" width="330" alt="Pixel Guard settings inside Discord"></a>
+  <a href="https://holloware.dev/pixelguard/"><img src="assets/pixelguard-reports.svg" width="409" alt="A member reports a scam message, and moderators remove it from one card"></a>
+  <a href="https://holloware.dev/pixelguard/"><img src="assets/pixelguard-logs.svg" width="400" alt="Pixel Guard's logs scrolling by: a deleted scam with who removed it, a changed name and picture, and members joining and leaving"></a>
 </p>
 
 <br>
