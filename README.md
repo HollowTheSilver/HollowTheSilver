@@ -9,11 +9,13 @@
   <br>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-security-dark.svg"><img src="assets/badge-security-light.svg" alt="Security: Reformed Rootkit Enjoyer"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-education-dark.svg"><img src="assets/badge-education-light.svg" alt="Education: High School Dropout"></picture>
+  <br>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-flags-dark.svg"><img src="assets/badge-flags-light.svg" alt="United States and Puerto Rico"></picture>
 </p>
 
 <p align="center">
   Founder of <b>Holloware</b> and <b>Holdout Research</b><br>
-  <a href="#work-with-me">Work With Me</a>
+  <a href="#work-with-me">Work With Me</a>&nbsp;&middot;&nbsp;<a href="https://discord.gg/9Xj68BpKRb">Discord</a>
 </p>
 
 <br>
@@ -21,9 +23,9 @@
 <a href="https://github.com/HollowTheSilver/CascadeUI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-cascade-dark.png"><img src="assets/banner-cascade-light.png" alt="CascadeUI: an open source framework for building interactive Discord apps in Python" width="100%"></picture></a>
 
 <p>
-  <img src="https://img.shields.io/github/stars/HollowTheSilver/CascadeUI?logo=github&label=stars&style=flat&labelColor=262c36&color=59626d&logoColor=white" alt="Stars" align="absmiddle">
-  <img src="https://img.shields.io/pypi/v/pycascadeui?logo=pypi&label=version&style=flat&labelColor=262c36&color=59626d&logoColor=white" alt="Version" align="absmiddle">
-  <img src="https://img.shields.io/github/license/HollowTheSilver/CascadeUI?style=flat&labelColor=262c36&color=59626d&logoColor=white" alt="License: MIT" align="absmiddle">
+  <img src="https://img.shields.io/github/stars/HollowTheSilver/CascadeUI?logo=github&label=stars&style=flat&labelColor=262c36&color=8a4b3c&logoColor=white" alt="Stars" align="absmiddle">
+  <img src="https://img.shields.io/pypi/v/pycascadeui?logo=pypi&label=version&style=flat&labelColor=262c36&color=8a4b3c&logoColor=white" alt="Version" align="absmiddle">
+  <img src="https://img.shields.io/github/license/HollowTheSilver/CascadeUI?style=flat&labelColor=262c36&color=8a4b3c&logoColor=white" alt="License: MIT" align="absmiddle">
   &nbsp;<a href="https://github.com/HollowTheSilver/CascadeUI">Code</a>&nbsp;&middot;&nbsp;<a href="https://hollowthesilver.github.io/CascadeUI/">Documentation</a>&nbsp;&middot;&nbsp;<a href="https://pypi.org/project/pycascadeui/">PyPI</a>&nbsp;&middot;&nbsp;<a href="https://github.com/sponsors/HollowTheSilver">Sponsor</a>
 </p>
 
@@ -39,9 +41,9 @@
 <a href="https://holloware.dev/pixelguard/"><img src="assets/banner-pixelguard.png" width="100%" alt="Pixel Guard: The Unified Discord Security Solution"></a>
 
 <p>
-  <img src="https://img.shields.io/badge/status-live-59626d?style=flat&labelColor=262c36&color=59626d&logoColor=white" alt="Status: live" align="absmiddle">
-  <img src="https://img.shields.io/badge/license-Proprietary-59626d?style=flat&labelColor=262c36&color=59626d&logoColor=white" alt="License: Proprietary" align="absmiddle">
-  <img src="https://img.shields.io/badge/built_with-CascadeUI-59626d?style=flat&labelColor=262c36&color=59626d&logoColor=white" alt="Built with CascadeUI" align="absmiddle">
+  <img src="https://img.shields.io/badge/status-live-42618c?style=flat&labelColor=262c36&color=42618c&logoColor=white" alt="Status: live" align="absmiddle">
+  <img src="https://img.shields.io/badge/license-Proprietary-42618c?style=flat&labelColor=262c36&color=42618c&logoColor=white" alt="License: Proprietary" align="absmiddle">
+  <img src="https://img.shields.io/badge/built_with-CascadeUI-42618c?style=flat&labelColor=262c36&color=42618c&logoColor=white" alt="Built with CascadeUI" align="absmiddle">
   &nbsp;<a href="https://holloware.dev/pixelguard/">See it work</a>
 </p>
 
@@ -60,6 +62,7 @@ My company, Holloware, designs, secures and manages Discord communities of all s
 
 <p>
   <a href="mailto:contact@holloware.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-contact-dark.svg"><img src="assets/badge-contact-light.svg" alt="Get in Touch" align="absmiddle"></picture></a>
+  <a href="https://discord.gg/9Xj68BpKRb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-discord-dark.svg"><img src="assets/badge-discord-light.svg" alt="Join My Discord" align="absmiddle"></picture></a>
   &nbsp;<a href="mailto:contact@holloware.dev">contact@holloware.dev</a>
 </p>
 
