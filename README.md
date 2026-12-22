@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  Founder of <b>Holloware</b> and <b>Holdout Research</b><br>
+  Building <b>Holloware</b> and <b>Holdout Research</b><br>
   <a href="#work-with-me">Work With Me</a>&nbsp;&middot;&nbsp;<a href="https://discord.gg/9Xj68BpKRb">Discord</a>
 </p>
 
@@ -27,16 +27,11 @@
 <p>
   <img src="https://img.shields.io/github/stars/HollowTheSilver/CascadeUI?logo=github&label=stars&style=flat&labelColor=262c36&color=8a4b3c&logoColor=white" alt="Stars" align="absmiddle">
   <img src="https://img.shields.io/pypi/v/pycascadeui?logo=pypi&label=version&style=flat&labelColor=262c36&color=8a4b3c&logoColor=white" alt="Version" align="absmiddle">
-  <img src="https://img.shields.io/github/license/HollowTheSilver/CascadeUI?style=flat&labelColor=262c36&color=8a4b3c&logoColor=white" alt="License: MIT" align="absmiddle">
-  &nbsp;<a href="https://github.com/HollowTheSilver/CascadeUI">Code</a>&nbsp;&middot;&nbsp;<a href="https://hollowthesilver.github.io/CascadeUI/">Documentation</a>&nbsp;&middot;&nbsp;<a href="https://pypi.org/project/pycascadeui/">PyPI</a>&nbsp;&middot;&nbsp;<a href="https://github.com/sponsors/HollowTheSilver">Sponsor</a>
+  <img src="https://img.shields.io/github/license/HollowTheSilver/CascadeUI?style=flat&labelColor=262c36&color=8a4b3c&logoColor=white" alt="License: MIT" align="absmiddle">&nbsp;
+  <a href="https://github.com/HollowTheSilver/CascadeUI">Code</a>&nbsp;&middot;&nbsp;<a href="https://hollowthesilver.github.io/CascadeUI/">Documentation</a>&nbsp;&middot;&nbsp;<a href="https://pypi.org/project/pycascadeui/">PyPI</a>&nbsp;&middot;&nbsp;<a href="https://github.com/sponsors/HollowTheSilver">Sponsor</a>
 </p>
 
 <a href="https://github.com/HollowTheSilver/CascadeUI"><img src="assets/cascadeui-hero.svg" width="100%" alt="One click in a CascadeUI interface sends a change to a shared store, and every interface that uses it redraws"></a>
-
-<p align="center">
-  <a href="https://github.com/HollowTheSilver/CascadeUI"><img src="assets/cascadeui-player.svg" width="435" alt="A music player made with CascadeUI, playing, pausing and skipping inside Discord"></a>
-  <a href="https://github.com/HollowTheSilver/CascadeUI"><img src="assets/cascadeui-wizard.svg" width="374" alt="A character creator made with CascadeUI, moving through its steps inside Discord"></a>
-</p>
 
 <br>
 
@@ -49,8 +44,8 @@
 <p>
   <img src="https://img.shields.io/badge/status-live-42618c?style=flat&labelColor=262c36&color=42618c&logoColor=white" alt="Status: live" align="absmiddle">
   <img src="https://img.shields.io/badge/license-Proprietary-42618c?style=flat&labelColor=262c36&color=42618c&logoColor=white" alt="License: Proprietary" align="absmiddle">
-  <img src="https://img.shields.io/badge/built_with-CascadeUI-42618c?style=flat&labelColor=262c36&color=42618c&logoColor=white" alt="Built with CascadeUI" align="absmiddle">
-  &nbsp;<a href="https://holloware.dev/pixelguard/">See it work</a>
+  <img src="https://img.shields.io/badge/uses-CascadeUI-42618c?style=flat&labelColor=262c36&color=42618c&logoColor=white" alt="Uses CascadeUI" align="absmiddle">&nbsp;
+  <a href="https://holloware.dev/pixelguard/">See it work</a>
 </p>
 
 <a href="https://holloware.dev/pixelguard/"><img src="assets/pixelguard-engine.svg" width="100%" alt="Pixel Guard checks messages as they pass, stops a scam, a deceptive link and an impersonator, and files each on record"></a>
@@ -68,8 +63,8 @@ My company, Holloware, designs, secures and manages Discord communities of all s
 
 <p>
   <a href="mailto:contact@holloware.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-contact-dark.svg"><img src="assets/badge-contact-light.svg" alt="Get in Touch" align="absmiddle"></picture></a>
-  <a href="https://discord.gg/9Xj68BpKRb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-discord-dark.svg"><img src="assets/badge-discord-light.svg" alt="Join My Discord" align="absmiddle"></picture></a>
-  &nbsp;<a href="mailto:contact@holloware.dev">contact@holloware.dev</a>
+  <a href="https://discord.gg/9Xj68BpKRb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-discord-dark.svg"><img src="assets/badge-discord-light.svg" alt="My Discord" align="absmiddle"></picture></a>&nbsp;
+  <a href="mailto:contact@holloware.dev">contact@holloware.dev</a>
 </p>
 
 <table>
@@ -78,7 +73,7 @@ My company, Holloware, designs, secures and manages Discord communities of all s
     <td width="420" valign="top"><b>Server Design</b><br>Layout, roles and artwork</td>
   </tr>
   <tr>
-    <td width="420" valign="top"><b>Security</b><br>Scam protection, permissions and AutoMod</td>
+    <td width="420" valign="top"><b>Security</b><br>Pixel Guard, our own bot, and AutoMod rules</td>
     <td width="420" valign="top"><b>Management</b><br>Moderators, administration and analytics</td>
   </tr>
 </table>
