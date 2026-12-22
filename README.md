@@ -20,6 +20,8 @@
 
 <br>
 
+<p><img src="assets/divider.svg" width="100%" alt=""></p>
+
 <a href="https://github.com/HollowTheSilver/CascadeUI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-cascade-dark.png"><img src="assets/banner-cascade-light.png" alt="CascadeUI: an open source framework for building interactive Discord apps in Python" width="100%"></picture></a>
 
 <p>
@@ -37,6 +39,10 @@
 </p>
 
 <br>
+
+<br>
+
+<p><img src="assets/divider.svg" width="100%" alt=""></p>
 
 <a href="https://holloware.dev/pixelguard/"><img src="assets/banner-pixelguard.png" width="100%" alt="Pixel Guard: The Unified Discord Security Solution"></a>
 
