@@ -39,7 +39,7 @@
 
 <p><img src="assets/divider.svg" width="100%" alt=""></p>
 
-<a href="https://holloware.dev/pixelguard/"><img src="assets/banner-pixelguard.png" width="100%" alt="Pixel Guard: The Unified Discord Security Solution"></a>
+<a href="https://holloware.dev/pixelguard/"><img src="assets/banner-pixelguard.png" width="100%" alt="PixelGuard: The Unified Discord Security Solution"></a>
 
 <p>
   <img src="https://img.shields.io/badge/status-live-42618c?style=flat&labelColor=262c36&color=42618c&logoColor=white" alt="Status: live" align="absmiddle">
@@ -48,11 +48,9 @@
   <a href="https://holloware.dev/pixelguard/">See it work</a>
 </p>
 
-<a href="https://holloware.dev/pixelguard/"><img src="assets/pixelguard-engine.svg" width="100%" alt="Pixel Guard checks messages as they pass, stops a scam, a deceptive link and an impersonator, and files each on record"></a>
+<a href="https://holloware.dev/pixelguard/"><img src="assets/pixelguard-engine.svg" width="100%" alt="Messages run through PixelGuard untouched. A scam, a deceptive link and an impersonator each light several detections at once, and each is filed on record"></a>
 
 <p align="center">
-  <a href="https://holloware.dev/pixelguard/"><img src="assets/pixelguard-reports.svg" width="409" alt="A member reports a scam message, and moderators remove it from one card"></a>
-  <a href="https://holloware.dev/pixelguard/"><img src="assets/pixelguard-logs.svg" width="400" alt="Pixel Guard's logs scrolling by: a deleted scam with who removed it, a changed name and picture, and members joining and leaving"></a>
 </p>
 
 <br>
@@ -73,7 +71,7 @@ My company, Holloware, designs, secures and manages Discord communities of all s
     <td width="420" valign="top"><b>Server Design</b><br>Layout, roles and artwork</td>
   </tr>
   <tr>
-    <td width="420" valign="top"><b>Security</b><br>Pixel Guard, our own bot, and AutoMod rules</td>
+    <td width="420" valign="top"><b>Security</b><br>PixelGuard, our own bot, and AutoMod rules</td>
     <td width="420" valign="top"><b>Management</b><br>Moderators, administration and analytics</td>
   </tr>
 </table>
