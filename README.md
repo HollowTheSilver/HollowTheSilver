@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  Building <b>Holloware</b> and <b>Holdout Research</b><br>
+  Building <b>Holloware</b> and <b>Holdout&nbsp;Research</b><br>
   <a href="#work-with-me">Work With Me</a>&nbsp;&middot;&nbsp;<a href="https://discord.gg/9Xj68BpKRb">Discord</a>
 </p>
 
@@ -43,36 +43,32 @@
 
 <p>
   <img src="https://img.shields.io/badge/status-live-42618c?style=flat&labelColor=262c36&color=42618c&logoColor=white" alt="Status: live" align="absmiddle">
-  <img src="https://img.shields.io/badge/license-Proprietary-42618c?style=flat&labelColor=262c36&color=42618c&logoColor=white" alt="License: Proprietary" align="absmiddle">
   <img src="https://img.shields.io/badge/uses-CascadeUI-42618c?style=flat&labelColor=262c36&color=42618c&logoColor=white" alt="Uses CascadeUI" align="absmiddle">&nbsp;
   <a href="https://holloware.dev/pixelguard/">See it work</a>
 </p>
 
 <a href="https://holloware.dev/pixelguard/"><img src="assets/pixelguard-engine.svg" width="100%" alt="Messages run through PixelGuard untouched. A scam, a deceptive link and an impersonator each light several detections at once, and each is filed on record"></a>
 
-<p align="center">
-</p>
-
 <br>
 
 ## Work With Me
 
-My company, Holloware, designs, secures and manages Discord communities of all sizes, and builds the bots behind them.
+My company designs, secures and manages Discord communities of all sizes, with custom bots developed in&#8209;house.
 
 <p>
-  <a href="mailto:contact@holloware.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-contact-dark.svg"><img src="assets/badge-contact-light.svg" alt="Get in Touch" align="absmiddle"></picture></a>
-  <a href="https://discord.gg/9Xj68BpKRb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-discord-dark.svg"><img src="assets/badge-discord-light.svg" alt="My Discord" align="absmiddle"></picture></a>&nbsp;
+  <a href="mailto:contact@holloware.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-contact-dark.svg"><img src="assets/badge-contact-light.svg" alt="Get in Touch" height="35" align="absmiddle"></picture></a>
+  <a href="https://discord.gg/9Xj68BpKRb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-discord-dark.svg"><img src="assets/badge-discord-light.svg" alt="My Discord" height="35" align="absmiddle"></picture></a>&nbsp;
   <a href="mailto:contact@holloware.dev">contact@holloware.dev</a>
 </p>
 
 <table>
   <tr>
-    <td width="420" valign="top"><b>Bots</b><br>Built for your server, or licensed ready-made</td>
-    <td width="420" valign="top"><b>Server Design</b><br>Layout, roles and artwork</td>
+    <td width="420" valign="top"><b>Discord Bots</b><br>Custom development, licensing, hosting and maintenance</td>
+    <td width="420" valign="top"><b>Server Design</b><br>Structure, permissions, onboarding and original artwork</td>
   </tr>
   <tr>
-    <td width="420" valign="top"><b>Security</b><br>PixelGuard, our own bot, and AutoMod rules</td>
-    <td width="420" valign="top"><b>Management</b><br>Moderators, administration and analytics</td>
+    <td width="420" valign="top"><b>Security</b><br>Scam and impersonation protection, audits and incident response</td>
+    <td width="420" valign="top"><b>Management</b><br>Administration, moderation staffing and reporting</td>
   </tr>
 </table>
 
