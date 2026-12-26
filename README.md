@@ -31,9 +31,7 @@
   <a href="https://github.com/HollowTheSilver/CascadeUI">Code</a>&nbsp;&middot;&nbsp;<a href="https://hollowthesilver.github.io/CascadeUI/">Documentation</a>&nbsp;&middot;&nbsp;<a href="https://pypi.org/project/pycascadeui/">PyPI</a>&nbsp;&middot;&nbsp;<a href="https://github.com/sponsors/HollowTheSilver">Sponsor</a>
 </p>
 
-<a href="https://github.com/HollowTheSilver/CascadeUI"><img src="assets/cascadeui-hero.svg" width="100%" alt="One click in a CascadeUI interface sends a change to a shared store, and every interface that uses it redraws"></a>
-
-<br>
+<a href="https://github.com/HollowTheSilver/CascadeUI"><img src="assets/cascadeui-hero.svg" width="100%" alt="One click on a CascadeUI panel drops a change into the store, and a ripple redraws every panel that uses it"></a>
 
 <br>
 
@@ -44,21 +42,37 @@
 <p>
   <img src="https://img.shields.io/badge/status-live-42618c?style=flat&labelColor=262c36&color=42618c&logoColor=white" alt="Status: live" align="absmiddle">
   <img src="https://img.shields.io/badge/uses-CascadeUI-42618c?style=flat&labelColor=262c36&color=42618c&logoColor=white" alt="Uses CascadeUI" align="absmiddle">&nbsp;
-  <a href="https://holloware.dev/pixelguard/">See it work</a>
+  <a href="https://holloware.dev/pixelguard/">Get Access</a>
 </p>
 
 <a href="https://holloware.dev/pixelguard/"><img src="assets/pixelguard-engine.svg" width="100%" alt="Messages run through PixelGuard untouched. A scam, a deceptive link and an impersonator each light several detections at once, and each is filed on record"></a>
 
 <br>
 
-## Work With Me
+<p><img src="assets/divider.svg" width="100%" alt=""></p>
+
+<a href="https://holloware.dev/slapjack/"><img src="assets/banner-slapjack.png" width="100%" alt="SlapJack: Official Discord Bot"></a>
+
+<p>
+  <img src="https://img.shields.io/badge/status-live-2f6b4a?style=flat&labelColor=262c36&color=2f6b4a&logoColor=white" alt="Status: live" align="absmiddle">
+  <img src="https://img.shields.io/badge/uses-CascadeUI-2f6b4a?style=flat&labelColor=262c36&color=2f6b4a&logoColor=white" alt="Uses CascadeUI" align="absmiddle">&nbsp;
+  <a href="https://slapjack.app">Play Now</a>
+</p>
+
+<a href="https://holloware.dev/slapjack/"><img src="assets/slapjack-one-night.webp" width="100%" alt="A player links his SlapJack account to Discord, climbs the tournament leaderboard, wins at ten and reaches number one for the season"></a>
+
+<br>
+
+
+<a id="work-with-me"></a>
+
+<h2><img src="assets/hollow.png" width="44" height="44" alt="" align="absmiddle">&nbsp; Work With Me</h2>
 
 My company designs, secures and manages Discord communities of all sizes, with custom bots developed in&#8209;house.
 
 <p>
-  <a href="mailto:contact@holloware.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-contact-dark.svg"><img src="assets/badge-contact-light.svg" alt="Get in Touch" height="35" align="absmiddle"></picture></a>
-  <a href="https://discord.gg/9Xj68BpKRb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-discord-dark.svg"><img src="assets/badge-discord-light.svg" alt="My Discord" height="35" align="absmiddle"></picture></a>&nbsp;
-  <a href="mailto:contact@holloware.dev">contact@holloware.dev</a>
+  <a href="mailto:contact@holloware.dev" title="contact@holloware.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-contact-dark.svg"><img src="assets/badge-contact-light.svg" alt="Get in Touch" height="35" align="absmiddle"></picture></a>
+  <a href="https://discord.gg/9Xj68BpKRb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-discord-dark.svg"><img src="assets/badge-discord-light.svg" alt="My Discord" height="35" align="absmiddle"></picture></a>
 </p>
 
 <table>
