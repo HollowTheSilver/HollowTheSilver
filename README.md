@@ -14,7 +14,6 @@
 </p>
 
 <p align="center">
-  Building <b>Holloware</b> and <b>Holdout&nbsp;Research</b><br>
   <a href="#work-with-me">Work With Me</a>&nbsp;&middot;&nbsp;<a href="https://discord.gg/9Xj68BpKRb">Discord</a>
 </p>
 
@@ -110,4 +109,9 @@ My company designs, secures and manages Discord communities of all sizes, with c
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tool-amazonwebservices-dark.svg"><img src="assets/tool-amazonwebservices-light.svg" alt="AWS"></picture>
 </p>
 
-<p align="center"><sub>&copy; 2026 Holloware</sub></p>
+<br>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/holloware-dark.svg"><img src="assets/holloware-light.svg" height="26" alt="Holloware"></picture><br>
+  <sub>&copy; 2026</sub>
+</p>
