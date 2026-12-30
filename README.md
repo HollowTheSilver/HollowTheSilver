@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/nameplate-dark.svg"><img src="assets/nameplate-light.svg" alt="Hollow" width="100%"></picture>
+  <a href="https://holloware.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nameplate-dark.svg"><img src="assets/nameplate-light.svg" alt="Hollow" width="100%"></picture></a>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 
 <p><img src="assets/divider.svg" width="100%" alt=""></p>
 
-<a href="https://github.com/HollowTheSilver/CascadeUI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-cascade-dark.png"><img src="assets/banner-cascade-light.png" alt="CascadeUI: an open source framework for building interactive Discord apps in Python" width="100%"></picture></a>
+<a href="https://github.com/HollowTheSilver/CascadeUI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-outline-dark.png"><img src="assets/banner-outline-light.png" alt="CascadeUI: an open source framework for building interactive Discord apps in Python" width="100%"></picture></a>
 
 <p>
   <img src="https://img.shields.io/github/stars/HollowTheSilver/CascadeUI?logo=github&label=stars&style=flat&labelColor=262c36&color=8a4b3c&logoColor=white" alt="Stars" align="absmiddle">
@@ -30,7 +30,21 @@
   <a href="https://github.com/HollowTheSilver/CascadeUI">Code</a>&nbsp;&middot;&nbsp;<a href="https://hollowthesilver.github.io/CascadeUI/">Documentation</a>&nbsp;&middot;&nbsp;<a href="https://pypi.org/project/pycascadeui/">PyPI</a>&nbsp;&middot;&nbsp;<a href="https://github.com/sponsors/HollowTheSilver">Sponsor</a>
 </p>
 
-<a href="https://github.com/HollowTheSilver/CascadeUI"><img src="assets/cascadeui-hero.svg" width="100%" alt="One click on a CascadeUI panel drops a change into the store, and a ripple redraws every panel that uses it"></a>
+<a href="https://github.com/HollowTheSilver/CascadeUI"><img src="assets/cascadeui-hero.svg" width="100%" alt="One click on a CascadeUI panel drops a change into the store, a ripple redraws every panel that uses it, and the ripple draws back in to become the CascadeUI mark"></a>
+
+<br>
+
+<p><img src="assets/divider.svg" width="100%" alt=""></p>
+
+<a href="https://holloware.dev/bettorcombat/"><img src="assets/banner-bettorcombat.png" width="100%" alt="Bettor Combat: MMA Prediction Contests for Discord"></a>
+
+<p>
+  <img src="https://img.shields.io/badge/status-early%20access-b32b3a?style=flat&labelColor=262c36&color=b32b3a&logoColor=white" alt="Status: early access" align="absmiddle">
+  <img src="https://img.shields.io/badge/uses-CascadeUI-b32b3a?style=flat&labelColor=262c36&color=b32b3a&logoColor=white" alt="Uses CascadeUI" align="absmiddle">&nbsp;
+  <a href="https://holloware.dev/bettorcombat/try/">Demo</a>
+</p>
+
+<a href="https://holloware.dev/bettorcombat/"><img src="assets/bettorcombat-loop.webp" width="100%" alt="A head kick lands, and the fight turns out to be inside a Discord message. Members lock a winner, a method and a round, an upset comes true, the rankings move, and medals and giveaways follow"></a>
 
 <br>
 
