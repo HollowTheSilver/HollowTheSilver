@@ -44,7 +44,7 @@
   <a href="https://holloware.dev/bettorcombat/try/">Demo</a>
 </p>
 
-<a href="https://holloware.dev/bettorcombat/"><img src="assets/bettorcombat-loop.webp" width="100%" alt="A head kick lands, and the fight turns out to be inside a Discord message. Members lock a winner, a method and a round, an upset comes true, the rankings move, and medals and giveaways follow"></a>
+<a href="https://holloware.dev/bettorcombat/"><img src="assets/bettorcombat-loop.webp" width="100%" alt="A head kick lands, and the fight turns out to be inside a Discord message. Members lock a winner, a method and a round, an upset comes true, the rankings move, and medals and roles follow"></a>
 
 <br>
 
