@@ -114,18 +114,20 @@ My company designs, secures and manages Discord communities of all sizes, with c
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tool-python-dark.svg"><img src="assets/tool-python-light.svg" alt="Python"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tool-javascript-dark.svg"><img src="assets/tool-javascript-light.svg" alt="JavaScript"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tool-discord-dark.svg"><img src="assets/tool-discord-light.svg" alt="discord.py"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tool-postgresql-dark.svg"><img src="assets/tool-postgresql-light.svg" alt="PostgreSQL"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tool-pandas-dark.svg"><img src="assets/tool-pandas-light.svg" alt="pandas"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tool-pandas-dark.svg"><img src="assets/tool-pandas-light.svg" alt="pandas"></picture><br>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tool-numpy-dark.svg"><img src="assets/tool-numpy-light.svg" alt="NumPy"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tool-opencv-dark.svg"><img src="assets/tool-opencv-light.svg" alt="OpenCV"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tool-docker-dark.svg"><img src="assets/tool-docker-light.svg" alt="Docker"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tool-amazonwebservices-dark.svg"><img src="assets/tool-amazonwebservices-light.svg" alt="AWS"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tool-cloudflare-dark.svg"><img src="assets/tool-cloudflare-light.svg" alt="Cloudflare"></picture>
 </p>
 
 <br>
 
 <p align="center">
-  <a href="https://holloware.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/holloware-dark.svg"><img src="assets/holloware-light.svg" height="26" alt="Holloware"></picture></a><br>
+  <a href="https://holloware.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/holloware-dark.svg"><img src="assets/holloware-light.svg" height="26" alt="holloware.dev"></picture></a><br>
   <sub>&copy; 2026</sub>
 </p>
