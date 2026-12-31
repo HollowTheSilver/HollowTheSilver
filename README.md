@@ -129,5 +129,5 @@ My company designs, secures and manages Discord communities of all sizes, with c
 
 <p align="center">
   <a href="https://holloware.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/holloware-dark.svg"><img src="assets/holloware-light.svg" height="26" alt="holloware.dev"></picture></a><br>
-  <sub>&copy; 2026</sub>
+  <sub>&copy; 2027</sub>
 </p>
